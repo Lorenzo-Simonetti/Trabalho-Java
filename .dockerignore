@@ -1,0 +1,17 @@
+target/
+.git/
+.env*
+.postman/
+postman/
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+*.ipr
+*.iws
+*.log
+*.tmp
+*.swp
+*~
